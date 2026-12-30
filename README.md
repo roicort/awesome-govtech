@@ -170,3 +170,4 @@ Useful tools.
 ## Procurement
 
   - [OpenSAM](https://github.com/eddyflores100-lang/OpenSAM) - An open source autonomous AI agent for U.S. federal contracting — SAM.gov opportunity discovery, viability scoring, and proposal drafting.
+  - [VelocityBids Benchmarks](https://github.com/deep-velocity/velocitybids-benchmarks-mcp) - A local MCP server for finding state DOT bid tabs and comparing historical unit prices and public bid response times.
