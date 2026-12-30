@@ -170,3 +170,4 @@ Useful tools.
 ## Procurement
 
   - [OpenSAM](https://github.com/eddyflores100-lang/OpenSAM) - An open source autonomous AI agent for U.S. federal contracting — SAM.gov opportunity discovery, viability scoring, and proposal drafting.
+  - [VPAT 2.5 & WCAG 2.1 AA Checklist Kit](https://github.com/ww1049282751/vpat-2-5-wcag-checklist-kit) - MIT-licensed WCAG 2.1 Level A/AA (50 criteria) JSON/CSV/Markdown audit templates and zero-dependency Node.js honest-conformance validator for U.S. Section 508 and ADA Title II procurement ACR preparation.
